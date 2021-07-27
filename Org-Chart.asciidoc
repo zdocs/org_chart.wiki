@@ -22,7 +22,10 @@ zmmailboxdctl restart
 == Configuration Changes
 As `zimbra` user, modify `zimbraGalLdapAttrMap` attribute to add manager field and restart the services:
 
-`zmprov mcf +zimbraGalLdapAttrMap manager=managerzmmailboxdctl restart`
+```
+zmprov mcf +zimbraGalLdapAttrMap manager=manager
+zmmailboxdctl restart
+```
 
 == Creating Hierarchy
 The Organisation Hierarchy feature is now enabled on the system. To create the hierarchy and assign users to the manager, the Administrator will have to do it from the command line. Assume the following for this example scenario:
