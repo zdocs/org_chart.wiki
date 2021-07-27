@@ -14,10 +14,14 @@ apt-get update
 apt-get install zimbra-zimlet-org-chart
 ```
 As `zimbra` user, restart mailbox service:
-`su - zimbrazmmailboxdctl restart`
+```
+su - zimbra
+zmmailboxdctl restart
+```
 
 == Configuration Changes
 As `zimbra` user, modify `zimbraGalLdapAttrMap` attribute to add manager field and restart the services:
+
 `zmprov mcf +zimbraGalLdapAttrMap manager=managerzmmailboxdctl restart`
 
 == Creating Hierarchy
@@ -42,7 +46,7 @@ Some of the other fields in the Org Char Card are
 
 * Display Name
 * Profile Photo
-* Department
+* [.line-through]#Department#
 * Title
 * Phone (`telephoneNumber` attribute)
 
