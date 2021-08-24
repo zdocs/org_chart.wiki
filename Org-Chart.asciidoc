@@ -53,5 +53,7 @@ Some of the other fields in the Org Char Card are
 * Title
 * Phone (`telephoneNumber` attribute)
 
+Org Chart also has ```check-boxes``` to select the email-address and directly populate the "TO" field for composing a ```new``` mail.
 
+image::https://github.com/zdocs/randompages/blob/1cd8ae6051ebcd89f2f8d39ef24269d300888231/select%20and%20compose.png[Or Chart with Compose]
 
