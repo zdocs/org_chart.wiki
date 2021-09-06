@@ -10,7 +10,7 @@ An organizational chart is a diagram that shows the structure of an organization
 ## Prerequisites
 * Ensure that the domain has GALsync configured.
 
-##Installation
+## Installation
 `Ubuntu 16/18`
 ```
 apt-get update
@@ -22,7 +22,7 @@ su - zimbra
 zmmailboxdctl restart
 ```
 
-##Configuration Changes
+## Configuration Changes
 As a `zimbra` user, modify the `zimbraGalLdapAttrMap` attribute to add manager field and restart the services:
 
 ```
@@ -30,7 +30,7 @@ zmprov mcf +zimbraGalLdapAttrMap manager=manager
 zmmailboxdctl restart
 ```
 
-##Creating Hierarchy
+## Creating Hierarchy
 The Organisation Hierarchy feature is now enabled on the system. The Administrator will need CLI access to create the hierarchy and assign a manager to the users. 
 
 Assume the following for this example scenario:
