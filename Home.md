@@ -22,8 +22,8 @@ su - zimbra
 zmmailboxdctl restart
 ```
 
-## Configuration Changes
-As a `zimbra` user, modify the `zimbraGalLdapAttrMap` attribute to add manager field and restart the services:
+## Configuration Requirements
+As a `zimbra` user, modify the GAL attribute map (`zimbraGalLdapAttrMap` attribute) and add the manager field. Ensure that you restart the mailboxd service.
 
 ```
 zmprov mcf +zimbraGalLdapAttrMap manager=manager
