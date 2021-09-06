@@ -1,4 +1,4 @@
-= Zimbra Organisation Chart
+=Zimbra Organisation Chart
 
 An organizational chart is a diagram that shows the structure of an organization and the relationships and relative ranks of its parts and positions/jobs.
 
@@ -7,10 +7,10 @@ An organizational chart is a diagram that shows the structure of an organization
 * Available on the Modern UI as a zimlet.
 * Select users and populate the composer.
 
-== Prerequisites
+==Prerequisites
 * Ensure that the domain has GALsync configured.
 
-== Installation
+==Installation
 `Ubuntu 16/18`
 ```
 apt-get update
