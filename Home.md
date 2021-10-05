@@ -62,5 +62,5 @@ Some of the other fields in the display are:
 
 The org-chart also has `check-boxes` to select the email address and directly populate the "TO" field in the new mail composer.
 
-image::https://github.com/zdocs/org_chart/blob/main/select%20and%20compose.png[Org Chart with Compose]
+![Org Chart](https://github.com/zdocs/org_chart/blob/main/select%20and%20compose.png)
 
